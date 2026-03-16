@@ -1,0 +1,20 @@
+build_lib(
+  LIBNAME ns3-base
+  SOURCE_FILES
+    model/p4sim-egress-port.cc
+    model/p4sim-packet-context.cc
+    model/p4sim-pipeline-stub.cc
+    model/p4sim-switch-net-device.cc
+    model/p4sim-traffic-manager-adapter.cc
+  HEADER_FILES
+    model/p4sim-egress-port.h
+    model/p4sim-packet-context.h
+    model/p4sim-pipeline-stub.h
+    model/p4sim-switch-net-device.h
+    model/p4sim-traffic-manager-adapter.h
+  LIBRARIES_TO_LINK
+    ${libcore}
+    ${libnetwork}
+  TEST_SOURCES
+    test/p4sim-switch-smoke-test.cc
+)
